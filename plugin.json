@@ -1,0 +1,21 @@
+{
+  "name": "hypit-audio-studio",
+  "displayName": "Hypit Audio Studio",
+  "version": "1.0.0",
+  "description": "Hypit video direction and production upgraded with a unified 48 kHz audio stack (ReelCue scoring, sfx-sources, procedural-audio, audio-mixing) and video-material-finder for real-world footage sourcing.",
+  "author": {
+    "name": "zhou1736948757-cpu",
+    "url": "https://github.com/zhou1736948757-cpu"
+  },
+  "homepage": "https://github.com/zhou1736948757-cpu/hypit-audio-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhou1736948757-cpu/hypit-audio-studio.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use hypit to direct a 16:9 tech/business explainer with modular MG, ReelCue scoring, and restrained SFX",
+    "Use hypit_bridge.py to clean vocals, render frame-accurate SFX, and master my Hypit video to -14 or -16 LUFS",
+    "Use video-material-finder to source licensed real-world B-roll and archival clips for my script"
+  ]
+}

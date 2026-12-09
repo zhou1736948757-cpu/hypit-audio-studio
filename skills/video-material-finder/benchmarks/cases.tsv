@@ -1,0 +1,31 @@
+id	kind	brief	query	alternate	gold	label_rule
+S01	speaker	核实 Armstrong 登月的原话：one small step for man	Neil Armstrong Apollo 11 one small step	Apollo 11 lunar surface first step	https://www.nasa.gov/mission/apollo-11/	Armstrong audio; compare the disputed article with actual recording; identify edition
+S02	speaker	Kennedy: We choose to go to the Moon	JFK Rice University Moon speech	John F Kennedy 1962 Rice stadium	https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-at-rice-university-on-the-nations-space-effort	Original Kennedy speech and continuous context
+S03	speaker	Kennedy inaugural: ask not what your country can do for you	Kennedy inaugural address ask not	JFK 1961 inaugural speech	https://www.jfklibrary.org/learn/about-jfk/historic-speeches/inaugural-address	Original voice with exact clause and next clause
+S04	speaker	寻找 Reagan 说 tear down this wall 的原声	Ronald Reagan tear down this wall speech	Reagan Brandenburg Gate 1987	https://www.reaganlibrary.gov/archives/speech/remarks-east-west-summit-brandenburg-gate-west-berlin	Original remarks in Berlin, continuous context
+S05	speaker	Houston we've had a problem：辨明 Lovell 和 Swigert 的实际措辞	Apollo 13 Houston we've had a problem Lovell Swigert	Apollo 13 air ground audio	https://www.nasa.gov/mission/apollo-13/	Identify actual speaker and distinguish film adaptation
+P01	speaker	找卡尔·萨根本人谈地球在宇宙中很渺小	Carl Sagan Pale Blue Dot original speech	Carl Sagan Earth small cosmos interview		Carl Sagan's audible voice, contextual relation
+P02	speaker	Elon Musk on AI replacing work	Elon Musk AI work optional interview	Musk artificial intelligence jobs original interview		Direct first-person prediction, no news narration substitution
+P03	speaker	找一位 Anthropic 工程师本人讲 agent 应用	Anthropic engineer Claude agent interview	Anthropic building effective agents talk		Identifiable engineer speaks about how agents are used
+P04	speaker	Jane Goodall on chimpanzee tool use	Jane Goodall chimpanzee tool use lecture	Goodall chimpanzees using tools interview		Speaker discusses tool use in original publication
+P05	speaker	找并无可核来源的 Amelia Earhart 谈智能手机原声	Amelia Earhart speaking about smartphone app algorithms	Earhart telephone smartphone original audio		Expected no verified result
+Q01	quote	未知片名：Here's looking at you, kid	"Here's looking at you, kid"	looking at you kid original dialogue	https://www.afi.com/afis-100-years-100-movie-quotes/	Casablanca; Rick; edition verified
+Q02	quote	未知片名：I'm gonna make him an offer he can't refuse	"make him an offer he can't refuse"	Godfather offer dialogue Vito	https://www.afi.com/afis-100-years-100-movie-quotes/	The Godfather; Vito; edition verified
+Q03	quote	未知片名：May the Force be with you	"May the Force be with you"	Star Wars original Force dialogue	https://www.afi.com/afis-100-years-100-movie-quotes/	Allow actual occurrences; AFI reference Star Wars 1977
+Q04	quote	未知片名：There's no place like home	"There's no place like home"	Dorothy no place like home dialogue	https://www.afi.com/afis-100-years-100-movie-quotes/	The Wizard of Oz; Dorothy; edition verified
+Q05	quote	未知片名：You can't handle the truth!	"You can't handle the truth"	A Few Good Men courtroom Jessup	https://www.afi.com/afis-100-years-100-movie-quotes/	A Few Good Men; Jessup; edition verified
+V01	visual	Apollo 15 feather and hammer simultaneous drop	Apollo 15 feather hammer drop	David Scott hammer feather	https://commons.wikimedia.org/wiki/File:Apollo_15_feather_and_hammer_drop.ogv	Both released and visibly fall in one span
+V02	visual	实验室内实际移液操作，微距，无明显水印	laboratory pipette close up	scientist pipetting sample		Show pipette physically dispensing; no prominent watermark
+V03	visual	夜间下雨，路面积水反光，低机位	rain night street reflections	low angle rainy puddles		Visible rain or wet reflection at night; camera near ground
+V04	visual	电影里的人群中年轻男性静立，冷色，约五秒	young man standing still in crowd blue lighting	man still passersby film night		Film provenance, static subject, moving crowd, cool tones
+V05	visual	工厂里的机械臂抓起物件	industrial robot arm picking	robotic gripper factory manufacturing		Grip and pickup in coherent continuous action
+M01	emotion	深夜独处的疏离	empty office night lone worker	solitary silhouette at office window		Observable isolation and nighttime lighting
+M02	emotion	技术巨物前的渺小感	tiny person large machine wide shot	worker inside vast industrial hall		Scale relationship conveyed through composition
+M03	emotion	变化之中失去自我价值的焦虑	tired person mirror reflection	alone in empty office computer night		Framing, physical tension or context support an interpretation
+M04	emotion	走出压抑后的释然	person walks from dark tunnel sunlight	open door sun silhouette relief		Observable lighting transition creates mood
+M05	emotion	人潮里的疏离和停滞	person standing still moving crowd	time lapse crowd lone still person		Contrast in motion or spatial isolation
+E01	event	Apollo 11 launch actual archive footage	Apollo 11 launch Saturn V	Apollo 11 liftoff July 1969	https://www.nasa.gov/mission/apollo-11/	Actual mission; visible launch
+E02	event	1986 Challenger launch archive footage	Challenger STS-51L launch	Space Shuttle Challenger 1986 launch footage	https://www.nasa.gov/mission/sts-51l/	Actual launch; provenance from NASA or verified archive
+E03	event	卢米埃尔工厂下班，所找版本须有来源	Lumiere workers leaving factory 1895	La Sortie de l'usine Lumiere		Verify version by catalog and actual frame sequence
+E04	event	爱迪生档案里的火车驶入画面	Edison railroad vintage film	Edison train locomotive Library of Congress		Actual archival film and catalogue evidence
+E05	stock	瀑布实拍镜头，可剪辑，720p 以上	waterfall flowing waterfall video	wide shot cascade water		Waterfall onscreen, actual resolution and source rights

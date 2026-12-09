@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12
+requests>=2.32
+librosa>=0.10
+soxr>=0.3
